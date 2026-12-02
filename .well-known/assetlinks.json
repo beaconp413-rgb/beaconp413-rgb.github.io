@@ -34,5 +34,17 @@
         "24:7F:C3:93:BD:C3:80:BF:00:25:E3:6A:30:BA:8E:4C:46:16:1B:84:E1:ED:05:A0:71:E7:3B:D1:8E:6D:3A:F6"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ph.ubepos.bulacan",
+      "sha256_cert_fingerprints": [
+        "E2:2A:2D:44:9B:87:63:BC:98:7F:B9:DD:3B:65:19:C3:45:5B:47:F5:54:04:CB:B6:08:C5:5F:32:6C:38:9D:11"
+      ]
+    }
   }
 ]
